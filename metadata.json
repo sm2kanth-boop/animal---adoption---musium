@@ -1,0 +1,6 @@
+{
+  "name": "Animal Adaptations Museum",
+  "description": "A natural-history museum website exploring structural, physiological, and behavioral animal adaptations across six global habitats. Presented equally by CMR School, Kundapally and Powered by Oroindia.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

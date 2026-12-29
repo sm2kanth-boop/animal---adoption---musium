@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Match Lab — Animal Adaptations Museum</title>
+    <meta
+      name="description"
+      content="Test your museum observation skills by matching animal adaptations to their native habitats or solving field case studies."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="index.html">Animal Adaptations Museum</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Overview</a>
+          <a class="nav-link" href="habitats.html">Habitats</a>
+          <a class="nav-link" href="match.html" aria-current="page">Match Lab</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn-primary header-cta" href="habitats.html">Explore Halls</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-nav" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <a class="nav-link" href="index.html">Overview</a>
+        <a class="nav-link" href="habitats.html">Habitats</a>
+        <a class="nav-link" href="match.html" aria-current="page">Match Lab</a>
+        <a class="nav-link" href="about.html">About</a>
+      </nav>
+      <a class="btn-primary" href="habitats.html">Explore Habitat Halls</a>
+    </div>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <p class="kicker">Interactive Workshop · Two Study Modes</p>
+          <h1>Adaptation Match Lab</h1>
+          <p>
+            Read biological clues drawn from the museum archive and match each survival feature to its home habitat or answer a field case study. Your highest local scores save on this device.
+          </p>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="lab-toolbar">
+          <div class="mode-switch" role="group" aria-label="Lab mode">
+            <button type="button" class="mode-btn" data-lab-mode="match" aria-pressed="true">Trait Matcher (8)</button>
+            <button type="button" class="mode-btn" data-lab-mode="quiz" aria-pressed="false">Field Case Study (6)</button>
+          </div>
+
+          <div class="score-bar" aria-live="polite">
+            <span>Score: <strong data-score-current>0 / 8</strong></span>
+            <span>Streak: <strong data-score-streak>0</strong></span>
+            <span>Best: <strong data-score-best>0 / 8</strong></span>
+            <button type="button" class="btn-text" data-reset-best>Reset best</button>
+          </div>
+        </div>
+
+        <div class="lab-stage" data-lab-stage></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-credits" aria-label="Project credits">
+          <div class="footer-credit-cell">
+            <span class="footer-credit-label">Presented By</span>
+            <span class="footer-credit-name">CMR School, Kundapally</span>
+          </div>
+          <div class="footer-credit-cell">
+            <span class="footer-credit-label">Technology Partner</span>
+            <span class="footer-credit-name">Powered by Oroindia.com</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Animal Adaptations Museum · Educational Exhibition Archive</span>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Overview</a>
+            <a href="habitats.html">Habitats</a>
+            <a href="match.html">Match Lab</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

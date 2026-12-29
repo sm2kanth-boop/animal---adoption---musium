@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animal Adaptations Museum — CMR School, Kundapally &amp; Oroindia.com</title>
+    <meta
+      name="description"
+      content="A natural-history museum exploring structural, physiological, and behavioral animal adaptations across six global habitats. Presented equally by CMR School, Kundapally and Powered by Oroindia.com."
+    />
+    <meta property="og:title" content="Animal Adaptations Museum" />
+    <meta
+      property="og:description"
+      content="Explore twelve museum specimens across six extreme habitats, interactive comparisons, and the Adaptation Match Lab."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="index.html">Animal Adaptations Museum</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html" aria-current="page">Overview</a>
+          <a class="nav-link" href="habitats.html">Habitats</a>
+          <a class="nav-link" href="match.html">Match Lab</a>
+          <a class="nav-link" href="about.html">About</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn-primary header-cta" href="habitats.html">Explore Halls</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-menu-toggle
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobile-nav" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <a class="nav-link" href="index.html" aria-current="page">Overview</a>
+        <a class="nav-link" href="habitats.html">Habitats</a>
+        <a class="nav-link" href="match.html">Match Lab</a>
+        <a class="nav-link" href="about.html">About</a>
+      </nav>
+      <a class="btn-primary" href="habitats.html">Explore Habitat Halls</a>
+    </div>
+
+    <main id="main-content">
+      <!-- Exhibition Hero -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">Natural History Exhibition · Specimen Collection</p>
+            <h1 class="hero-title">How Life Shapes Itself to Survive</h1>
+            <p class="hero-lead">
+              Step through six biome halls to examine the anatomical structures, internal body chemistry, and learned behaviors that allow animals to endure blazing deserts, polar blizzards, and the pitch-black ocean floor.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-primary" href="habitats.html">Enter Habitat Halls</a>
+              <a class="btn-text" href="match.html">Try the Match Lab →</a>
+            </div>
+            <p class="hero-credit-note">
+              Co-presented equally by <strong>CMR School, Kundapally</strong> and <strong>Powered by Oroindia.com</strong>.
+            </p>
+          </div>
+
+          <figure class="hero-visual">
+            <div class="plate-frame">
+              <div class="plate-media">
+                <img
+                  src="assets/hero_museum_hall.jpg"
+                  alt="Pale limestone arches and glass specimen cabinets inside the Animal Adaptations Museum gallery"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+            </div>
+            <figcaption class="figure-caption">
+              Fig. 1 — Main Exhibition Gallery, Structural &amp; Comparative Adaptations Wing
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Exhibition Index Strip -->
+      <section class="index-strip" aria-label="Exhibition summary">
+        <div class="container index-grid">
+          <div class="index-cell">
+            <span class="index-value">12</span>
+            <span class="index-label">Catalogued specimen plates</span>
+          </div>
+          <div class="index-cell">
+            <span class="index-value">06</span>
+            <span class="index-label">Filterable biome halls</span>
+          </div>
+          <div class="index-cell">
+            <span class="index-value">03</span>
+            <span class="index-label">Adaptation classifications</span>
+          </div>
+          <div class="index-cell">
+            <span class="index-value">02</span>
+            <span class="index-label">Interactive lab challenges</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Specimen Triptych (3-Tier Editorial Salience) -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="kicker">Curator’s Selection · Featured Plates</p>
+              <h2 class="section-title">Three Contrasting Solutions to Extreme Stress</h2>
+              <p class="section-sub">
+                Select any museum plate below to open its full accession ledger with measurements, scientific notes, and evolutionary trade-offs.
+              </p>
+            </div>
+            <a class="btn-secondary" href="habitats.html">View All 12 Specimens</a>
+          </div>
+
+          <div class="featured-grid">
+            <button type="button" class="featured-card featured-card--lead" data-inspect-id="fennec-fox">
+              <div class="plate-frame">
+                <div class="plate-media">
+                  <img
+                    src="assets/specimen_fennec_fox.jpg"
+                    alt="Watercolor and ink natural history plate of a Fennec fox showing oversized vascular ears"
+                    referrerpolicy="no-referrer"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="featured-body">
+                <div class="meta-line">
+                  <span class="accession">AAM-101</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Arid Desert</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Structural</span>
+                </div>
+                <h3>Fennec Fox</h3>
+                <span class="latin-name">Vulpes zerda</span>
+                <p>
+                  Thin oversized ears packed with shallow blood vessels act as desert radiators, shedding body heat without sacrificing precious water to heavy panting.
+                </p>
+                <span class="featured-link">Inspect specimen plate →</span>
+              </div>
+            </button>
+
+            <button type="button" class="featured-card" data-inspect-id="arctic-fox">
+              <div class="plate-frame">
+                <div class="plate-media">
+                  <img
+                    src="assets/specimen_arctic_fox.jpg"
+                    alt="Watercolor and ink natural history plate of an Arctic fox in dense white winter coat"
+                    referrerpolicy="no-referrer"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="featured-body">
+                <div class="meta-line">
+                  <span class="accession">AAM-102</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Arctic Tundra</span>
+                </div>
+                <h3>Arctic Fox</h3>
+                <span class="latin-name">Vulpes lagopus</span>
+                <p>
+                  Small rounded ears and dense fur-lined footpads preserve core warmth below -40°C while shifting coat color with the snowline.
+                </p>
+                <span class="featured-link">Inspect plate →</span>
+              </div>
+            </button>
+
+            <button type="button" class="featured-card" data-inspect-id="anglerfish">
+              <div class="plate-frame">
+                <div class="plate-media plate-media--abyssal">
+                  <img
+                    src="assets/specimen_anglerfish.jpg"
+                    alt="Scientific lithograph plate of a deep-sea blackdevil anglerfish with glowing lure"
+                    referrerpolicy="no-referrer"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="featured-body">
+                <div class="meta-line">
+                  <span class="accession">AAM-103</span>
+                  <span class="meta-sep" aria-hidden="true">·</span>
+                  <span>Deep Ocean</span>
+                </div>
+                <h3>Humpback Blackdevil</h3>
+                <span class="latin-name">Melanocetus johnsonii</span>
+                <p>
+                  Houses symbiotic glowing bacteria inside a brow-mounted lure to draw prey across the sunless midnight zone.
+                </p>
+                <span class="featured-link">Inspect plate →</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Three Pillars of Adaptation -->
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="kicker">Taxonomy Guide</p>
+              <h2 class="section-title">Three Forms of Biological Adaptation</h2>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-col">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M12 36 C12 20, 22 10, 36 10 C36 24, 26 36, 12 36 Z" />
+                <path d="M12 36 L30 16" />
+                <circle cx="23" cy="23" r="3" />
+              </svg>
+              <h3>01. Structural</h3>
+              <p>
+                Physical shapes, appendages, and body coverings — from vascular desert ears and snowshoe paws to concave rock-climbing hooves and hinged abyssal jaws.
+              </p>
+              <div class="pillar-example">
+                Featured specimen: <a href="habitats.html?habitat=alpine">Snow Leopard (Alpine Peaks) →</a>
+              </div>
+            </article>
+
+            <article class="pillar-col">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <circle cx="24" cy="24" r="14" />
+                <path d="M17 24 C19 18, 29 18, 31 24 C29 30, 19 30, 17 24 Z" />
+                <line x1="24" y1="6" x2="24" y2="10" />
+                <line x1="24" y1="38" x2="24" y2="42" />
+              </svg>
+              <h3>02. Physiological</h3>
+              <p>
+                Internal chemical and organ processes — including camel fat metabolism, myoglobin oxygen storage for deep whale dives, and diet-derived frog skin alkaloids.
+              </p>
+              <div class="pillar-example">
+                Featured specimen: <a href="habitats.html?habitat=ocean">Sperm Whale (Deep Ocean) →</a>
+              </div>
+            </article>
+
+            <article class="pillar-col">
+              <svg class="pillar-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <circle cx="24" cy="24" r="13" stroke-dasharray="4 3" />
+                <circle cx="24" cy="24" r="5" />
+                <path d="M24 7 L24 11 M41 24 L37 24 M24 41 L24 37 M7 24 L11 24" />
+              </svg>
+              <h3>03. Behavioral</h3>
+              <p>
+                Instinctive or learned survival routines — rotating emperor penguin winter huddles, dry-season lungfish estivation, and tidal mudskipper foraging trips.
+              </p>
+              <div class="pillar-example">
+                Featured specimen: <a href="habitats.html?habitat=wetland">African Lungfish (Wetlands) →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Comparison Lens -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="kicker">Interactive Specimen Study</p>
+              <h2 class="section-title">Compare Opposite Evolutionary Solutions</h2>
+              <p class="section-sub">
+                Switch the environmental lens below to fade between side-by-side field notes from different biome halls.
+              </p>
+            </div>
+          </div>
+
+          <div class="lens-controls" role="group" aria-label="Comparison theme">
+            <button type="button" class="lens-btn" data-lens="heat" aria-pressed="true">Heat Balance</button>
+            <button type="button" class="lens-btn" data-lens="grip" aria-pressed="false">Surface Grip</button>
+            <button type="button" class="lens-btn" data-lens="darkness" aria-pressed="false">Darkness</button>
+            <button type="button" class="lens-btn" data-lens="scarcity" aria-pressed="false">Water Scarcity</button>
+          </div>
+
+          <div class="lens-stage" data-lens-stage aria-live="polite">
+            <article class="lens-entry">
+              <div class="lens-thumb">
+                <img src="assets/specimen_fennec_fox.jpg" alt="Fennec fox" referrerpolicy="no-referrer" />
+              </div>
+              <div>
+                <p class="kicker">Heat Dissipation · Desert</p>
+                <h3>Fennec Fox</h3>
+                <p class="latin-name">Vulpes zerda</p>
+                <p class="lens-trait">Maximizes ear surface area</p>
+                <p class="lens-desc">
+                  Thin vascular ears release excess thermal energy into shaded desert air, avoiding water loss from heavy panting.
+                </p>
+              </div>
+            </article>
+
+            <article class="lens-entry">
+              <div class="lens-thumb">
+                <img src="assets/specimen_arctic_fox.jpg" alt="Arctic fox" referrerpolicy="no-referrer" />
+              </div>
+              <div>
+                <p class="kicker">Heat Retention · Tundra</p>
+                <h3>Arctic Fox</h3>
+                <p class="latin-name">Vulpes lagopus</p>
+                <p class="lens-trait">Minimizes exposed extremities</p>
+                <p class="lens-desc">
+                  Compact rounded ears and short limbs curb radiative heat loss across freezing windblown snowfields.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Accessible Specimen Inspection Dialog -->
+    <dialog class="specimen-dialog" id="specimen-dialog" aria-labelledby="dialog-title-heading">
+      <div class="dialog-head">
+        <span class="accession" data-dialog-accession>AAM-101</span>
+        <button type="button" class="dialog-close" data-dialog-close aria-label="Close specimen sheet">×</button>
+      </div>
+      <div class="dialog-body">
+        <div class="plate-frame" data-dialog-media></div>
+        <div>
+          <p class="kicker">Accession Specimen Sheet</p>
+          <h2 class="dialog-title" id="dialog-title-heading" data-dialog-title>Specimen</h2>
+          <span class="latin-name dialog-latin" data-dialog-latin></span>
+          <p class="dialog-desc" data-dialog-desc></p>
+          <dl class="accession-dl" data-dialog-dl></dl>
+          <div class="tradeoff-note" data-dialog-tradeoff></div>
+        </div>
+      </div>
+      <div class="dialog-foot">
+        <button type="button" class="btn-secondary" data-dialog-prev>← Previous Plate</button>
+        <span class="accession" data-dialog-counter>1 / 12</span>
+        <button type="button" class="btn-secondary" data-dialog-next>Next Plate →</button>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-credits" aria-label="Project credits">
+          <div class="footer-credit-cell">
+            <span class="footer-credit-label">Presented By</span>
+            <span class="footer-credit-name">CMR School, Kundapally</span>
+          </div>
+          <div class="footer-credit-cell">
+            <span class="footer-credit-label">Technology Partner</span>
+            <span class="footer-credit-name">Powered by Oroindia.com</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Animal Adaptations Museum · Educational Exhibition Archive</span>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Overview</a>
+            <a href="habitats.html">Habitats</a>
+            <a href="match.html">Match Lab</a>
+            <a href="about.html">About</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
